@@ -1,4 +1,4 @@
-# callen-skills
+# Callen's skills
 
 **Skills your future self will thank you for using.**
 
@@ -36,7 +36,7 @@ cd ~/.skills
 
 Re-run `./setup.sh` any time you add, rename, or move a skill.
 
-> **Note:** Claude Code is supported today. Cursor and Windsurf hooks are stubbed in `setup.sh` — coming soon.
+> **Note:** Claude Code and Cursor are supported today. Windsurf is stubbed in `setup.sh` — coming soon. Use `./setup.sh --personal` to also install skills under `skills/personal/`.
 
 ---
 
@@ -100,7 +100,7 @@ Skills inside `deprecated/`, `in-progress/`, or `personal/` are automatically sk
 | IDE | Status |
 |-----|--------|
 | Claude Code | **Live** — symlinks to `~/.claude/skills/` |
-| Cursor | Planned |
+| Cursor | **Live** — symlinks to `~/.cursor/skills/` |
 | Windsurf | Planned |
 
 ---
