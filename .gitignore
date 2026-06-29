@@ -1,0 +1,140 @@
+# ─── macOS ───────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# ─── Windows ─────────────────────────────────────────────────────────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ─── Linux ───────────────────────────────────────────────────────────────────
+*~
+.fuse_hidden*
+.nfs*
+
+# ─── Local AI / editor tooling (not needed by consumers) ────────────────────
+.claude/
+.claude-plugin/
+.cursor/
+.vscode/
+*.code-workspace
+
+# ─── Editors: JetBrains (IntelliJ, PyCharm, WebStorm, etc.) ─────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ─── Editors: Vim / Neovim ───────────────────────────────────────────────────
+*.swp
+*.swo
+*.swn
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+Session.vim
+.netrwhist
+tags
+
+# ─── Editors: Emacs ──────────────────────────────────────────────────────────
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ─── Editors: Sublime Text ───────────────────────────────────────────────────
+*.sublime-project
+*.sublime-workspace
+
+# ─── Editors: TextMate ───────────────────────────────────────────────────────
+*.tmproj
+*.tmproject
+tmtags
+
+# ─── Node / npm / yarn / pnpm ────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.yarn/cache
+.pnp.*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.npm
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ─── Ruby ────────────────────────────────────────────────────────────────────
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+.ruby-version
+
+# ─── Go ──────────────────────────────────────────────────────────────────────
+*.exe
+*.test
+*.out
+
+# ─── Rust ────────────────────────────────────────────────────────────────────
+target/
+Cargo.lock
+
+# ─── Java / Kotlin ───────────────────────────────────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+.gradle/
+build/
+
+# ─── Secrets / environment ───────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+
+# ─── Logs & temp ─────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+/tmp/
