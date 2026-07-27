@@ -67,9 +67,22 @@ link_skills_to_dir() {
     skill_name="$(basename "$skill_dir")"
     local link="$target_dir/$skill_name"
 
+    if [[ "$link" == "$skill_dir"/* ]]; then
+      echo "    skipped: $skill_name (link would be inside skill directory)"
+      continue
+    fi
+
+    local skill_real link_real
+    skill_real="$(cd "$skill_dir" && pwd -P)"
+
     if [[ -L "$link" ]]; then
-      ln -sf "$skill_dir" "$link"
-      echo "    updated: $skill_name"
+      link_real="$(cd "$(dirname "$link")" && cd -P "$(readlink "$link")" && pwd)"
+      if [[ "$link_real" == "$skill_real" ]]; then
+        echo "    ok:      $skill_name"
+      else
+        ln -sf "$skill_dir" "$link"
+        echo "    updated: $skill_name"
+      fi
     elif [[ -e "$link" ]]; then
       echo "    skipped: $skill_name (exists, not a symlink — remove manually to re-link)"
     else
@@ -77,7 +90,7 @@ link_skills_to_dir() {
       echo "    linked:  $skill_name"
     fi
     (( count++ )) || true
-  done < <(find "$SKILLS_DIR" -name "SKILL.md")
+  done < <(find -P "$SKILLS_DIR" -type f -name "SKILL.md")
 
   echo "    $count skill(s) processed"
 }
@@ -112,7 +125,14 @@ setup_windsurf() {
   echo "  [todo] Windsurf support not yet implemented"
 }
 
+validate_paths() {
+  "$REPO_DIR/scripts/validate-paths.sh"
+}
+
 echo "=== callen-skills setup ==="
+echo ""
+
+validate_paths
 echo ""
 
 echo "Claude Code:"

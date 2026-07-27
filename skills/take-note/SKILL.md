@@ -16,7 +16,7 @@ See [EXAMPLES.md](EXAMPLES.md) for worked examples.
 
 Default path: `~/repos/notes`
 
-Check whether this directory exists. If it does not, ask: "I couldn't find ~/repos/notes. Is this the right path, or would you like to point me somewhere else?" Expand `~` before use.
+Check whether this directory exists. If it does not, ask: "I couldn't find ~/repos/notes. Is this the right path, or would you like to point me somewhere else?" Expand `~` before use and treat the result as `NOTES_REPO` for the rest of the workflow.
 
 ### 2. Capture
 

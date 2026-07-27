@@ -229,7 +229,7 @@ Review organized content against the key-info checklist for the note type. For e
 
 ## File naming and directory structure
 
-**Directory:** `NOTES_REPO/YYYY/MM/` — create year and month folders if missing.
+**Directory:** `~/repos/notes/YYYY/MM/` — create year and month folders if missing.
 
 **Filename:** `noteType_dd_mm_yyyy.md`
 

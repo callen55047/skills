@@ -95,6 +95,20 @@ Skills inside `deprecated/`, `in-progress/`, or `personal/` are automatically sk
 
 ---
 
+## Path conventions
+
+Skills must stay portable across machines. Follow these rules when authoring or editing skill files:
+
+- **Never** use absolute user paths (`/Users/...`, `/home/...`).
+- **Default notes repo:** `~/repos/notes` — expand `~` before filesystem operations.
+- **Other workspace roots:** prefer `~/repos/<name>` over full paths.
+- **Symlinks in skill folders:** avoid self-referential or absolute symlinks; `setup.sh` creates install symlinks outside the repo.
+- If a skill needs a user-specific override, discover or ask at runtime — do not bake paths into committed files.
+
+`./setup.sh` runs `scripts/validate-paths.sh` before linking skills to catch violations.
+
+---
+
 ## IDE support
 
 | IDE | Status |

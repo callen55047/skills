@@ -13,7 +13,7 @@ See [REFERENCE.md](REFERENCE.md) for the full spec (source fetching, scope-based
 
 ### 1. Repo discovery
 
-Default path: `~/repos/notes`. If it does not exist, ask: "I couldn't find ~/repos/notes. Is this the right path, or would you like to point me somewhere else?" Expand `~` before use.
+Default path: `~/repos/notes`. If it does not exist, ask: "I couldn't find ~/repos/notes. Is this the right path, or would you like to point me somewhere else?" Expand `~` before use and treat the result as `NOTES_REPO` for the rest of the workflow.
 
 ### 2. Identify the subject and scope
 
